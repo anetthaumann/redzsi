@@ -22,23 +22,30 @@
     }
 
     .privacy-header {
-  background: var(--neon);
-  box-shadow: 0 6px 20px rgba(0,0,0,.15);
+  background: var(--bg);
+  box-shadow: none;
 }
 
 .privacy-header-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  max-width: 800px;
   gap: 24px;
-  padding: 16px 0;
+  padding: 24px 0 8px;
+}
+
+.privacy-header-row .brand__logo {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
 }
 
 .privacy-banner {
   display: block;
   width: auto;
-  max-width: 70%;
-  max-height: 80px;
+  max-width: 65%;
+  max-height: 130px;
   object-fit: contain;
 }
 
@@ -157,24 +164,22 @@
 
     @media (max-width: 768px) {
   .privacy-header-row {
-    flex-direction: column;
-    justify-content: center;
-    gap: 10px;
-    padding: 12px 0;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0 8px;
   }
 
   .privacy-header-row .brand__logo {
-    width: 60px;
-    height: 60px;
+    width: 70px;
+    height: 70px;
   }
 
   .privacy-banner {
-    width: auto;
-    max-width: 100%;
-    max-height: 65px;
+    max-width: 65%;
+    max-height: 90px;
   }
 
-    
       .privacy-logo {
         width: 80px;
       }
