@@ -22,25 +22,25 @@
     }
 
     .privacy-header {
-      background: #000;
-      border-bottom: 4px solid var(--neon);
-      padding: 18px 0;
-      text-align: center;
-    }
+  background: var(--neon);
+  box-shadow: 0 6px 20px rgba(0,0,0,.15);
+}
 
-    .privacy-logo {
-      display: block;
-      width: 100px;
-      height: auto;
-      margin: 0 auto;
-      border-radius: 10px;
-    }
+.privacy-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 0;
+}
 
-    .privacy-slogan {
-      color: #fff;
-      font-size: 13px;
-      margin: 10px 0 0;
-    }
+.privacy-banner {
+  display: block;
+  width: auto;
+  max-width: 70%;
+  max-height: 80px;
+  object-fit: contain;
+}
 
     .privacy-main {
       flex: 1;
@@ -156,6 +156,25 @@
     }
 
     @media (max-width: 768px) {
+  .privacy-header-row {
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 0;
+  }
+
+  .privacy-header-row .brand__logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .privacy-banner {
+    width: auto;
+    max-width: 100%;
+    max-height: 65px;
+  }
+
+    
       .privacy-logo {
         width: 80px;
       }
@@ -183,18 +202,19 @@
 <body class="privacy-page">
 
   <header class="privacy-header">
-    <div class="container">
+  <div class="container privacy-header-row">
 
-      <img class="privacy-logo"
-           src="images/logo.jpeg"
+    <div class="brand__logo">
+      <img src="images/logo.jpeg"
            alt="Redzsi Rent Szeged logó">
-
-      <p class="privacy-slogan">
-        Ha plusz hely kell neked, Redzsi Rent Szeged.
-      </p>
-
     </div>
-  </header>
+
+    <img class="privacy-banner"
+         src="images/borito.png"
+         alt="Ha plusz hely kell neked, Redzsi Rent Szeged.">
+
+  </div>
+</header>
 
   <main class="privacy-main">
     <div class="container privacy-container">
