@@ -15,214 +15,244 @@
   <link rel="canonical" href="https://www.redzsirentszeged.hu/adatkezeles-meta.html">
 
   <style>
-    .privacy-page {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
+  .privacy-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
 
-    .privacy-header {
-  background: var(--bg);
-  box-shadow: none;
-}
+  .privacy-header {
+    background: var(--bg);
+    box-shadow: none;
+  }
 
-.privacy-header-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  max-width: 800px;
-  gap: 24px;
-  padding: 24px 0 8px;
-}
-
-.privacy-header-row .brand__logo {
-  width: 100px;
-  height: 100px;
-  flex-shrink: 0;
-}
-
-.privacy-banner {
-  display: block;
-  width: auto;
-  max-width: 65%;
-  max-height: 130px;
-  object-fit: contain;
-}
-
-    .privacy-main {
-  flex: 1;
-  padding: 12px 0 32px;
-}
-
-    .privacy-container {
-      max-width: 800px;
-    }
-
-    .privacy-title {
-      text-align: center;
-      font-size: clamp(26px, 5vw, 36px);
-      line-height: 1.25;
-      margin: 0 0 10px;
-    }
-
-    .privacy-subtitle {
-      text-align: center;
-      color: #555;
-      font-size: 17px;
-      font-weight: 600;
-      margin: 0 0 24px;
-    }
-
-    .privacy-intro {
-      text-align: center;
-      margin-bottom: 24px;
-    }
-
-    .privacy-actions {
-      display: flex;
-      justify-content: flex-end;
-      margin-bottom: 16px;
-    }
-
-    .privacy-toggle {
-      background: #000;
-      color: var(--neon);
-      border: none;
-      border-radius: 10px;
-      padding: 10px 16px;
-      font: inherit;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .privacy-page .season-card {
-      margin: 12px 0;
-    }
-
-    .privacy-page .season-card summary {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 16px;
-    }
-
-    .privacy-page .season-card summary::after {
-      float: none;
-      flex-shrink: 0;
-    }
-
-    .privacy-content {
-      padding: 0 18px 18px;
-      overflow-wrap: anywhere;
-      font-size: 15px;
-    }
-
-    .privacy-content p {
-      margin: 10px 0;
-    }
-
-    .privacy-content ul {
-      padding-left: 20px;
-      margin: 10px 0;
-    }
-
-    .privacy-content li {
-      margin: 6px 0;
-    }
-
-    .privacy-content a {
-      color: #176b24;
-      font-weight: 700;
-      text-decoration: underline;
-    }
-
-    .privacy-bottom {
-      text-align: center;
-      margin-top: 28px;
-      font-size: 14px;
-    }
-
-    .privacy-bottom a {
-      color: #176b24;
-      font-weight: 700;
-    }
-
-    .privacy-page .footer {
-      margin-top: 0;
-    }
-
-    .privacy-page .footer-links {
-      flex-wrap: wrap;
-    }
-
-    .privacy-page :focus-visible {
-      outline: 3px solid #176b24;
-      outline-offset: 3px;
-    }
-
-    @media (max-width: 768px) {
   .privacy-header-row {
-    flex-direction: row;
+    display: flex;
     justify-content: space-between;
-    gap: 16px;
-    padding: 16px 0 8px;
+    align-items: center;
+    max-width: 800px;
+    gap: 24px;
+    padding: 24px 0 8px;
   }
 
   .privacy-header-row .brand__logo {
-    width: 70px;
-    height: 70px;
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
   }
 
   .privacy-banner {
+    display: block;
+    width: auto;
     max-width: 65%;
-    max-height: 90px;
-  }
-
-      .privacy-logo {
-        width: 80px;
-      }
-
-      .privacy-main {
-  padding: 12px 0 24px;
-}
-
-      .privacy-subtitle {
-        font-size: 15px;
-      }
-
-      .privacy-page .season-card summary {
-        font-size: 15px;
-        padding: 14px;
-      }
-
-      .privacy-content {
-        padding: 0 14px 14px;
-      }
-
-.privacy-header-row .brand__logo {
-    width: 110px;
-    height: 110px;
-    justify-self: start;
-  }
-
-  .privacy-banner {
-    width: 100%;
-    max-width: 220px;
     max-height: 130px;
-    justify-self: end;
+    object-fit: contain;
   }
 
-  .privacy-main .privacy-title {
+  .privacy-title-desktop {
     display: none;
   }
 
   .privacy-main {
-    padding-top: 8px;
+    flex: 1;
+    padding: 12px 0 32px;
   }
 
-  </style>
+  .privacy-container {
+    max-width: 800px;
+  }
+
+  .privacy-title {
+    text-align: center;
+    font-size: clamp(26px, 5vw, 36px);
+    line-height: 1.25;
+    margin: 0 0 10px;
+  }
+
+  .privacy-subtitle {
+    text-align: center;
+    color: #555;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 24px;
+  }
+
+  .privacy-intro {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  .privacy-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+  }
+
+  .privacy-toggle {
+    background: #000;
+    color: var(--neon);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .privacy-page .season-card {
+    margin: 12px 0;
+  }
+
+  .privacy-page .season-card summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 16px;
+  }
+
+  .privacy-page .season-card summary::after {
+    float: none;
+    flex-shrink: 0;
+  }
+
+  .privacy-content {
+    padding: 0 18px 18px;
+    overflow-wrap: anywhere;
+    font-size: 15px;
+  }
+
+  .privacy-content p {
+    margin: 10px 0;
+  }
+
+  .privacy-content ul {
+    padding-left: 20px;
+    margin: 10px 0;
+  }
+
+  .privacy-content li {
+    margin: 6px 0;
+  }
+
+  .privacy-content a {
+    color: #176b24;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+
+  .privacy-bottom {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 14px;
+  }
+
+  .privacy-bottom a {
+    color: #176b24;
+    font-weight: 700;
+  }
+
+  .privacy-page .footer {
+    margin-top: 0;
+  }
+
+  .privacy-page .footer-links {
+    flex-wrap: wrap;
+  }
+
+  .privacy-page :focus-visible {
+    outline: 3px solid #176b24;
+    outline-offset: 3px;
+  }
+
+
+  /* MOBILOS MEGJELENÉS – VÁLTOZATLAN */
+
+  @media (max-width: 768px) {
+
+    .privacy-header-row {
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0 8px;
+    }
+
+    .privacy-header-row .brand__logo {
+      width: 70px;
+      height: 70px;
+    }
+
+    .privacy-banner {
+      max-width: 65%;
+      max-height: 90px;
+    }
+
+    .privacy-main {
+      padding: 12px 0 24px;
+    }
+
+    .privacy-subtitle {
+      font-size: 15px;
+    }
+
+    .privacy-page .season-card summary {
+      font-size: 15px;
+      padding: 14px;
+    }
+
+    .privacy-content {
+      padding: 0 14px 14px;
+    }
+
+  }
+
+
+  /* ASZTALI MEGJELENÉS – ÚJ FEJLÉC */
+
+  @media (min-width: 769px) {
+
+    .privacy-header-row {
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: 220px 1fr 220px;
+      align-items: center;
+      gap: 20px;
+      padding: 24px 0 8px;
+    }
+
+    .privacy-title-desktop {
+      display: block;
+      font-size: clamp(24px, 2.8vw, 36px);
+      line-height: 1.2;
+      text-align: center;
+      margin: 0;
+    }
+
+    .privacy-header-row .brand__logo {
+      width: 110px;
+      height: 110px;
+      justify-self: start;
+    }
+
+    .privacy-banner {
+      width: 100%;
+      max-width: 220px;
+      max-height: 130px;
+      justify-self: end;
+    }
+
+    .privacy-main .privacy-title {
+      display: none;
+    }
+
+    .privacy-main {
+      padding-top: 8px;
+    }
+
+  }
+
+</style>
 </head>
 
 <body class="privacy-page">
