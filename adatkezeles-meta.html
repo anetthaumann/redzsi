@@ -1,10 +1,10 @@
-
 <!doctype html>
 <html lang="hu">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+  <meta name="robots" content="noindex">
+
   <title>Adatkezelési tájékoztató – Közösségi média | Redzsi Rent Szeged</title>
 
   <meta name="description" content="A Redzsi Rent Szeged Facebook- és Instagram-felületein keresztül érkező érdeklődések és ajánlatkérések adatkezelési tájékoztatója.">
@@ -15,273 +15,291 @@
   <link rel="canonical" href="https://www.redzsirentszeged.hu/adatkezeles-meta.html">
 
   <style>
-  .privacy-page {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
+    .privacy-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
 
-  .privacy-header {
-    background: var(--bg);
-    box-shadow: none;
-  }
-
-  .privacy-header-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    max-width: 800px;
-    gap: 24px;
-    padding: 24px 0 8px;
-  }
-
-  .privacy-header-row .brand__logo {
-    width: 100px;
-    height: 100px;
-    flex-shrink: 0;
-  }
-
-  .privacy-banner {
-    display: block;
-    width: auto;
-    max-width: 65%;
-    max-height: 130px;
-    object-fit: contain;
-  }
-
-  .privacy-title-desktop {
-    display: none;
-  }
-
-  .privacy-main {
-    flex: 1;
-    padding: 12px 0 32px;
-  }
-
-  .privacy-container {
-    max-width: 800px;
-  }
-
-  .privacy-title {
-    text-align: center;
-    font-size: clamp(26px, 5vw, 36px);
-    line-height: 1.25;
-    margin: 0 0 10px;
-  }
-
-  .privacy-subtitle {
-    text-align: center;
-    color: #555;
-    font-size: 17px;
-    font-weight: 600;
-    margin: 0 0 24px;
-  }
-
-  .privacy-intro {
-    text-align: center;
-    margin-bottom: 24px;
-  }
-
-  .privacy-actions {
-    display: flex;
-    justify-content: flex-end;
-    margin-bottom: 16px;
-  }
-
-  .privacy-toggle {
-    background: #000;
-    color: var(--neon);
-    border: none;
-    border-radius: 10px;
-    padding: 10px 16px;
-    font: inherit;
-    font-size: 14px;
-    font-weight: 700;
-    cursor: pointer;
-  }
-
-  .privacy-page .season-card {
-    margin: 12px 0;
-  }
-
-  .privacy-page .season-card summary {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    font-size: 16px;
-  }
-
-  .privacy-page .season-card summary::after {
-    float: none;
-    flex-shrink: 0;
-  }
-
-  .privacy-content {
-    padding: 0 18px 18px;
-    overflow-wrap: anywhere;
-    font-size: 15px;
-  }
-
-  .privacy-content p {
-    margin: 10px 0;
-  }
-
-  .privacy-content ul {
-    padding-left: 20px;
-    margin: 10px 0;
-  }
-
-  .privacy-content li {
-    margin: 6px 0;
-  }
-
-  .privacy-content a {
-    color: #176b24;
-    font-weight: 700;
-    text-decoration: underline;
-  }
-
-  .privacy-bottom {
-    text-align: center;
-    margin-top: 28px;
-    font-size: 14px;
-  }
-
-  .privacy-bottom a {
-    color: #176b24;
-    font-weight: 700;
-  }
-
-  .privacy-page .footer {
-    margin-top: 0;
-  }
-
-  .privacy-page .footer-links {
-    flex-wrap: wrap;
-  }
-
-  .privacy-page :focus-visible {
-    outline: 3px solid #176b24;
-    outline-offset: 3px;
-  }
-
-
-  /* MOBILOS MEGJELENÉS – VÁLTOZATLAN */
-
-  @media (max-width: 768px) {
+    .privacy-header {
+      background: var(--bg);
+      box-shadow: none;
+    }
 
     .privacy-header-row {
-      flex-direction: row;
+      display: flex;
       justify-content: space-between;
-      gap: 16px;
-      padding: 16px 0 8px;
-    }
-
-    .privacy-header-row .brand__logo {
-      width: 70px;
-      height: 70px;
-    }
-
-    .privacy-banner {
-      max-width: 65%;
-      max-height: 90px;
-    }
-
-    .privacy-main {
-      padding: 12px 0 24px;
-    }
-
-    .privacy-subtitle {
-      font-size: 15px;
-    }
-
-    .privacy-page .season-card summary {
-      font-size: 15px;
-      padding: 14px;
-    }
-
-    .privacy-content {
-      padding: 0 14px 14px;
-    }
-
-  }
-
-
-  /* ASZTALI MEGJELENÉS – ÚJ FEJLÉC */
-
-  @media (min-width: 769px) {
-
-    .privacy-header-row {
-      max-width: 1100px;
-      display: grid;
-      grid-template-columns: 220px 1fr 220px;
       align-items: center;
-      gap: 20px;
+      max-width: 800px;
+      gap: 24px;
       padding: 24px 0 8px;
     }
 
-    .privacy-title-desktop {
-      display: block;
-      font-size: clamp(24px, 2.8vw, 36px);
-      line-height: 1.2;
-      text-align: center;
-      margin: 0;
-    }
-
     .privacy-header-row .brand__logo {
-      width: 110px;
-      height: 110px;
-      justify-self: start;
+      width: 100px;
+      height: 100px;
+      flex-shrink: 0;
     }
 
     .privacy-banner {
-      width: 100%;
-      max-width: 220px;
+      display: block;
+      width: auto;
+      max-width: 65%;
       max-height: 130px;
-      justify-self: end;
-    }
-
-    .privacy-main .privacy-title {
-      display: none;
+      object-fit: contain;
     }
 
     .privacy-main {
-      padding-top: 8px;
+      flex: 1;
+      padding: 12px 0 32px;
     }
 
-  }
+    .privacy-container {
+      max-width: 800px;
+    }
 
-</style>
+    .privacy-title {
+      text-align: center;
+      font-size: clamp(26px, 5vw, 36px);
+      line-height: 1.25;
+      margin: 0 0 10px;
+    }
+
+    .privacy-subtitle {
+      text-align: center;
+      color: #555;
+      font-size: 17px;
+      font-weight: 600;
+      margin: 0 0 24px;
+    }
+
+    .privacy-intro {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .privacy-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 16px;
+    }
+
+    .privacy-toggle {
+      background: #000;
+      color: var(--neon);
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .privacy-page .season-card {
+      margin: 12px 0;
+    }
+
+    .privacy-page .season-card summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 16px;
+    }
+
+    .privacy-page .season-card summary::after {
+      float: none;
+      flex-shrink: 0;
+    }
+
+    .privacy-content {
+      padding: 0 18px 18px;
+      overflow-wrap: anywhere;
+      font-size: 15px;
+    }
+
+    .privacy-content p {
+      margin: 10px 0;
+    }
+
+    .privacy-content ul {
+      padding-left: 20px;
+      margin: 10px 0;
+    }
+
+    .privacy-content li {
+      margin: 6px 0;
+    }
+
+    .privacy-content a {
+      color: #176b24;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .privacy-bottom {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 14px;
+    }
+
+    .privacy-bottom a {
+      color: #176b24;
+      font-weight: 700;
+    }
+
+    .privacy-page .footer {
+      margin-top: 0;
+    }
+
+    .privacy-page .footer-links {
+      flex-wrap: wrap;
+    }
+
+    .privacy-page :focus-visible {
+      outline: 3px solid #176b24;
+      outline-offset: 3px;
+    }
+
+
+    /* MOBILOS MEGJELENÉS */
+
+    @media (max-width: 768px) {
+
+      .privacy-header-row {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 16px 0 8px;
+      }
+
+      .privacy-header-row .brand__logo {
+        width: 70px;
+        height: 70px;
+      }
+
+      .privacy-banner {
+        max-width: 65%;
+        max-height: 90px;
+      }
+
+      .privacy-main {
+        padding: 12px 0 24px;
+      }
+
+      .privacy-subtitle {
+        font-size: 15px;
+      }
+
+      .privacy-page .season-card summary {
+        font-size: 15px;
+        padding: 14px;
+      }
+
+      .privacy-content {
+        padding: 0 14px 14px;
+      }
+
+    }
+
+
+    /* ASZTALI MEGJELENÉS */
+
+    @media (min-width: 769px) {
+
+      .privacy-page .privacy-header-row {
+        width: calc(100% - 32px);
+        max-width: 1100px;
+        margin-inline: auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        align-items: center;
+        gap: 16px;
+        padding: 24px 0 8px;
+      }
+
+      .privacy-page .privacy-header-row .brand__logo {
+        width: 100px;
+        height: 100px;
+        justify-self: start;
+        grid-column: 1;
+        grid-row: 1;
+      }
+
+      .privacy-page .privacy-banner {
+        width: auto;
+        height: 100px;
+        max-width: 100%;
+        object-fit: contain;
+        justify-self: end;
+        grid-column: 3;
+        grid-row: 1;
+      }
+
+      .privacy-page .privacy-header-row .privacy-title {
+        grid-column: 2;
+        grid-row: 1;
+        font-size: clamp(24px, 2.8vw, 36px);
+        line-height: 1.2;
+        text-align: center;
+        white-space: nowrap;
+        margin: 0;
+      }
+
+      .privacy-page .privacy-main {
+        padding-top: 8px;
+      }
+
+    }
+
+
+    /* A CÍM ELHELYEZÉSE MOBILON */
+
+    @media (max-width: 768px) {
+
+      .privacy-page .privacy-header-row {
+        flex-wrap: wrap;
+      }
+
+      .privacy-page .privacy-header-row .privacy-title {
+        order: 3;
+        flex: 0 0 100%;
+        margin: 4px 0 0;
+      }
+
+      .privacy-page .privacy-main {
+        padding-top: 2px;
+      }
+
+    }
+
+  </style>
 </head>
 
 <body class="privacy-page">
 
   <header class="privacy-header">
-  <div class="container privacy-header-row">
+    <div class="container privacy-header-row">
 
-    <div class="brand__logo">
-      <img src="images/logo.jpeg"
-           alt="Redzsi Rent Szeged logó">
-    </div>
-
-    <h1 class="privacy-title-desktop">
-      Adatkezelési tájékoztató
-    </h1>
-
-    <img class="privacy-banner"
-         src="images/borito.png"
-         alt="Ha plusz hely kell neked, Redzsi Rent Szeged.">
-
-  </div>
-</header>
-
-  <main class="privacy-main">
-    <div class="container privacy-container">
+      <div class="brand__logo">
+        <img src="images/logo.jpeg"
+             alt="Redzsi Rent Szeged logó">
+      </div>
 
       <h1 class="privacy-title">
         Adatkezelési tájékoztató
       </h1>
+
+      <img class="privacy-banner"
+           src="images/borito.png"
+           alt="Ha plusz hely kell neked, Redzsi Rent Szeged.">
+
+    </div>
+  </header>
+
+  <main class="privacy-main">
+    <div class="container privacy-container">
 
       <p class="privacy-subtitle">
         Közösségi médián keresztül történő
@@ -303,6 +321,7 @@
           Összes megnyitása
         </button>
       </div>
+
 
       <!-- 1. ADATKEZELŐ -->
 
@@ -343,6 +362,7 @@
         </div>
       </details>
 
+
       <!-- 2. ADATKEZELÉSI CÉL -->
 
       <details class="season-card">
@@ -365,6 +385,7 @@
 
         </div>
       </details>
+
 
       <!-- 3. KEZELT ADATOK -->
 
@@ -404,6 +425,7 @@
         </div>
       </details>
 
+
       <!-- 4. JOGALAP -->
 
       <details class="season-card">
@@ -429,6 +451,7 @@
 
         </div>
       </details>
+
 
       <!-- 5. TÁROLÁS ÉS MEGŐRZÉS -->
 
@@ -469,6 +492,7 @@
 
         </div>
       </details>
+
 
       <!-- 6. HOZZÁFÉRÉS ÉS META -->
 
@@ -545,6 +569,7 @@
         </div>
       </details>
 
+
       <!-- 7. ÉRINTETTI JOGOK -->
 
       <details class="season-card">
@@ -605,6 +630,7 @@
 
         </div>
       </details>
+
 
       <div class="privacy-bottom">
 
