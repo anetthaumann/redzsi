@@ -1,0 +1,325 @@
+
+/* =========================================
+   REDZSI RENT SZEGED – SÜTIKEZELŐ
+   ========================================= */
+
+.redzsi-cookie {
+  --rc-green: #1ED300;
+  --rc-silver: #DDE0DF;
+  --rc-white: #FFFFFF;
+  --rc-text: #111111;
+
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+
+  width: min(540px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+
+  box-sizing: border-box;
+  padding: 24px;
+  background: var(--rc-white);
+  color: var(--rc-text);
+  border: 1px solid var(--rc-silver);
+  border-radius: 18px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.22);
+
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.redzsi-cookie *,
+.redzsi-cookie *::before,
+.redzsi-cookie *::after {
+  box-sizing: border-box;
+}
+
+.redzsi-cookie[hidden],
+.redzsi-cookie [hidden] {
+  display: none !important;
+}
+
+
+/* FEJLÉC */
+
+.redzsi-cookie__title {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+
+  background: var(--rc-green);
+  color: var(--rc-text);
+  border-radius: 10px;
+
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+
+/* BEVEZETŐ SZÖVEG */
+
+.redzsi-cookie__intro {
+  margin: 0 0 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* GOMBOK */
+
+.redzsi-cookie__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.redzsi-cookie__button {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 10px;
+
+  border: 1px solid var(--rc-silver);
+  border-radius: 9px;
+  background: var(--rc-silver);
+  color: var(--rc-text);
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.redzsi-cookie__button:hover {
+  background: #C9CDCB;
+}
+
+.redzsi-cookie__button:focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 3px;
+}
+
+
+/* EGYÉNI BEÁLLÍTÁSOK GOMB */
+
+.redzsi-cookie__button--settings {
+  margin-top: 10px;
+  background: var(--rc-white);
+}
+
+.redzsi-cookie__button--settings:hover {
+  background: #F2F3F3;
+}
+
+
+/* EGYÉNI BEÁLLÍTÁSOK PANEL */
+
+.redzsi-cookie__settings {
+  margin-top: 18px;
+}
+
+.redzsi-cookie__category {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 15px 0;
+  border-top: 1px solid var(--rc-silver);
+}
+
+.redzsi-cookie__category input {
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  margin: 3px 0 0;
+
+  accent-color: var(--rc-green);
+  cursor: pointer;
+}
+
+.redzsi-cookie__category input:disabled {
+  cursor: default;
+}
+
+.redzsi-cookie__category input:focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 3px;
+}
+
+.redzsi-cookie__category-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.redzsi-cookie__category-title {
+  display: block;
+  margin: 0 0 4px;
+
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--rc-text);
+}
+
+.redzsi-cookie__category-description {
+  display: block;
+  margin: 0;
+
+  font-size: 13px;
+  line-height: 1.5;
+  color: #555555;
+}
+
+.redzsi-cookie__always-active {
+  display: block;
+  margin-top: 5px;
+
+  font-size: 12px;
+  font-weight: 600;
+  color: #247A24;
+}
+
+
+/* BEÁLLÍTÁSOK MENTÉSE */
+
+.redzsi-cookie__button--save {
+  margin-top: 8px;
+}
+
+
+/* ADATKEZELÉSI TÁJÉKOZTATÓ */
+
+.redzsi-cookie__privacy {
+  margin: 16px 0 0;
+  text-align: center;
+  font-size: 12px;
+}
+
+.redzsi-cookie__privacy a {
+  color: #555555;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.redzsi-cookie__privacy a:hover {
+  color: #111111;
+}
+
+
+/* SÜTIBEÁLLÍTÁSOK ÚJRANYITÁSA */
+
+.redzsi-cookie-reopen {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.redzsi-cookie-reopen:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+
+/* GOOGLE TÉRKÉP – HOZZÁJÁRULÁS ELŐTT */
+
+.redzsi-map-notice {
+  padding: 18px;
+  background: #F4F5F5;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.redzsi-map-notice p {
+  margin: 0 0 10px;
+}
+
+.redzsi-map-notice button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.redzsi-map-notice[hidden] {
+  display: none !important;
+}
+
+
+/* MOBILNÉZET */
+
+@media (max-width: 600px) {
+  .redzsi-cookie {
+    width: calc(100% - 24px);
+    max-height: calc(100dvh - 24px);
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .redzsi-cookie__title {
+    font-size: 19px;
+    padding: 10px;
+    margin-bottom: 14px;
+  }
+
+  .redzsi-cookie__intro {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .redzsi-cookie__actions {
+    gap: 8px;
+  }
+
+  .redzsi-cookie__button {
+    font-size: 13px;
+    padding: 12px 8px;
+  }
+
+  .redzsi-cookie__category {
+    padding: 12px 0;
+  }
+}
+
+
+/* KISEBB KÉPERNYŐK */
+
+@media (max-width: 360px) {
+  .redzsi-cookie__actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* CSÖKKENTETT ANIMÁCIÓ */
+
+@media (prefers-reduced-motion: reduce) {
+  .redzsi-cookie__button {
+    transition: none;
+  }
+}
+
+/* GOOGLE TÉRKÉP ELREJTÉSE HOZZÁJÁRULÁS NÉLKÜL */
+
+.contact-map iframe[hidden] {
+  display: none !important;
+}
+
+.contact-map:has(iframe[hidden]) {
+  display: none !important;
+}
