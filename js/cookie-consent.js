@@ -208,11 +208,15 @@
       });
 
     const domains = [
-      "",
-      location.hostname,
-      "redzsirentszeged.hu",
-      ".redzsirentszeged.hu"
-    ];
+  "",
+  location.hostname,
+  "redzsirentszeged.hu",
+  ".redzsirentszeged.hu"
+];
+
+if (location.hostname.endsWith(".github.dev")) {
+  domains.push(".github.dev");
+}
 
     names.forEach(function (name) {
       const analyticsCookie =
@@ -625,7 +629,7 @@
 
         if (button) {
           event.preventDefault();
-          openBanner(true);
+          openBanner(false);
         }
       }
     );

@@ -10,12 +10,14 @@
   --rc-text: #111111;
 
   position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+  top: auto;
+  left: auto;
+  right: 16px;
+  bottom: 16px;
+  transform: none;
   z-index: 9999;
 
-  width: min(540px, calc(100% - 32px));
+  width: min(440px, calc(100% - 32px));
   max-height: calc(100dvh - 32px);
   overflow-y: auto;
 
@@ -23,9 +25,9 @@
   padding: 24px;
   background: var(--rc-white);
   color: var(--rc-text);
-  border: 1px solid var(--rc-silver);
+  border: 3px solid #000000;
   border-radius: 18px;
-  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
 
   font-family: inherit;
   font-size: 15px;
