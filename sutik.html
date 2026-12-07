@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Adatkezelési és sütikezelési tájékoztató | Redzsi Rent Szeged</title>
+
+  <meta name="description" content="A Redzsi Rent Szeged weboldalán alkalmazott sütik, statisztikai és marketingeszközök, valamint külső tartalmak adatkezelési és sütikezelési tájékoztatója.">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cookie-consent.css">
+  <script src="js/cookie-consent.js" defer></script>
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="canonical" href="https://www.redzsirentszeged.hu/sutik.html">
+
+  <style>
+    .privacy-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .privacy-header {
+      background: var(--bg);
+      box-shadow: none;
+    }
+
+    .privacy-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 800px;
+      gap: 24px;
+      padding: 24px 0 8px;
+    }
+
+    .privacy-header-row .brand__logo {
+      width: 100px;
+      height: 100px;
+      flex-shrink: 0;
+    }
+
+    .privacy-banner {
+      display: block;
+      width: auto;
+      max-width: 65%;
+      max-height: 130px;
+      object-fit: contain;
+    }
+
+    .privacy-main {
+      flex: 1;
+      padding: 12px 0 32px;
+    }
+
+    .privacy-container {
+      max-width: 800px;
+    }
+
+    .privacy-title {
+      text-align: center;
+      font-size: clamp(26px, 5vw, 36px);
+      line-height: 1.25;
+      margin: 0 0 10px;
+    }
+
+    .privacy-subtitle {
+      text-align: center;
+      color: #555;
+      font-size: 17px;
+      font-weight: 600;
+      margin: 0 0 24px;
+    }
+
+    .privacy-intro {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .privacy-actions {
+      display: flex;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .privacy-toggle {
+      background: #000;
+      color: var(--neon);
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .privacy-page .season-card {
+      margin: 12px 0;
+    }
+
+    .privacy-page .season-card summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 16px;
+    }
+
+    .privacy-page .season-card summary::after {
+      float: none;
+      flex-shrink: 0;
+    }
+
+    .privacy-content {
+      padding: 0 18px 18px;
+      overflow-wrap: anywhere;
+      font-size: 15px;
+    }
+
+    .privacy-content p {
+      margin: 10px 0;
+    }
+
+    .privacy-content ul {
+      padding-left: 20px;
+      margin: 10px 0;
+    }
+
+    .privacy-content li {
+      margin: 6px 0;
+    }
+
+    .privacy-content a {
+      color: #176b24;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .privacy-content h3 {
+      font-size: 16px;
+      margin: 22px 0 8px;
+    }
+
+    .privacy-bottom {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 14px;
+    }
+
+    .privacy-bottom a {
+      color: #176b24;
+      font-weight: 700;
+    }
+
+    .privacy-page .footer {
+      margin-top: 0;
+    }
+
+    .privacy-page .footer-links {
+      flex-wrap: wrap;
+    }
+
+    .privacy-page :focus-visible {
+      outline: 3px solid #176b24;
+      outline-offset: 3px;
+    }
+
+
+    /* MOBILOS MEGJELENÉS */
+
+    @media (max-width: 768px) {
+
+      .privacy-header-row {
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 16px 0 8px;
+      }
+
+      .privacy-header-row .brand__logo {
+        width: 70px;
+        height: 70px;
+      }
+
+      .privacy-banner {
+        max-width: 65%;
+        max-height: 90px;
+      }
+
+      .privacy-header-row .privacy-title {
+        order: 3;
+        flex: 0 0 100%;
+        margin: 4px 0 0;
+      }
+
+      .privacy-main {
+        padding: 2px 0 24px;
+      }
+
+      .privacy-subtitle {
+        font-size: 15px;
+      }
+
+      .privacy-page .season-card summary {
+        font-size: 15px;
+        padding: 14px;
+      }
+
+      .privacy-content {
+        padding: 0 14px 14px;
+      }
+
+    }
+
+
+    /* ASZTALI MEGJELENÉS */
+
+    @media (min-width: 769px) {
+
+      .privacy-page .privacy-header-row {
+        width: calc(100% - 32px);
+        max-width: 1100px;
+        margin-inline: auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        align-items: center;
+        gap: 16px;
+        padding: 24px 0 8px;
+      }
+
+      .privacy-page .privacy-header-row .brand__logo {
+        width: 100px;
+        height: 100px;
+        justify-self: start;
+        grid-column: 1;
+        grid-row: 1;
+      }
+
+      .privacy-page .privacy-banner {
+        width: auto;
+        height: 100px;
+        max-width: 100%;
+        object-fit: contain;
+        justify-self: end;
+        grid-column: 3;
+        grid-row: 1;
+      }
+
+      .privacy-page .privacy-header-row .privacy-title {
+        grid-column: 2;
+        grid-row: 1;
+        font-size: clamp(24px, 2.8vw, 36px);
+        line-height: 1.2;
+        text-align: center;
+        margin: 0;
+        max-width: 480px;
+      }
+
+      .privacy-page .privacy-main {
+        padding-top: 8px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body class="privacy-page" data-no-tracking="true">
+
+  <header class="privacy-header">
+    <div class="container privacy-header-row">
+
+      <div class="brand__logo">
+        <img src="images/logo.jpeg"
+             alt="Redzsi Rent Szeged logó">
+      </div>
+
+      <h1 class="privacy-title">
+        Adatkezelési és sütikezelési tájékoztató
+      </h1>
+
+      <img class="privacy-banner"
+           src="images/borito.png"
+           alt="Ha plusz hely kell neked, Redzsi Rent Szeged.">
+
+    </div>
+  </header>
+
+  <main class="privacy-main">
+    <div class="container privacy-container">
+
+      <p class="privacy-subtitle">
+        A weboldalon alkalmazott sütik és külső szolgáltatások
+      </p>
+
+      <p class="privacy-intro">
+        Jelen tájékoztató bemutatja, hogy weboldalunk
+        milyen sütiket és hasonló technológiákat alkalmaz,
+        milyen célból kezel adatokat, valamint hogyan
+        módosíthatja Ön a sütibeállításait.
+      </p>
+
+      <div class="privacy-actions">
+
+        <button type="button"
+                class="privacy-toggle"
+                id="privacy-toggle"
+                hidden>
+          Összes megnyitása
+        </button>
+
+      </div>
+
+
+      <!-- 1. ADATKEZELŐ -->
+
+      <details class="season-card">
+        <summary>1. Az adatkezelő adatai</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            <strong>Név:</strong>
+            Szeri László egyéni vállalkozó<br>
+
+            <strong>Márkanév:</strong>
+            Redzsi Rent Szeged<br>
+
+            <strong>Székhely:</strong>
+            6725 Szeged, Nemes Takács utca 38.<br>
+
+            <strong>Adószám:</strong>
+            56895861-1-26<br>
+
+            <strong>Nyilvántartási szám:</strong>
+            55596837
+          </p>
+
+          <p>
+            <strong>Weboldal:</strong>
+            <a href="https://www.redzsirentszeged.hu">
+              www.redzsirentszeged.hu
+            </a><br>
+
+            <strong>Telefon:</strong>
+            <a href="tel:+36305852621">
+              +36 30 58 52 621
+            </a><br>
+
+            <strong>E-mail:</strong>
+            <a href="mailto:redzsirentszeged@gmail.com">
+              redzsirentszeged@gmail.com
+            </a>
+          </p>
+
+        </div>
+      </details>
+
+
+      <!-- 2. SÜTIK ÉS HASONLÓ TECHNOLÓGIÁK -->
+
+      <details class="season-card">
+        <summary>2. Mik azok a sütik?</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            A sütik (cookie-k) olyan kis adatállományok,
+            amelyeket a weboldalak az Ön böngészőjében
+            helyezhetnek el.
+          </p>
+
+          <p>
+            Segítségükkel megjegyezhetők bizonyos
+            beállítások, mérhető a weboldal látogatottsága,
+            valamint támogatható a marketingtevékenység.
+          </p>
+
+          <p>
+            A sütik mellett weboldalunk hasonló
+            technológiákat is alkalmazhat, például
+            böngészőoldali helyi tárolást (localStorage)
+            és követőképpontot (pixelt).
+          </p>
+
+          <p>
+            Jelen tájékoztató ezek használatára is kiterjed.
+          </p>
+
+        </div>
+      </details>
+
+
+      <!-- 3. SZÜKSÉGES SÜTIK -->
+
+      <details class="season-card">
+        <summary>3. Szükséges sütik és helyi tárolás</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            Weboldalunk saját fejlesztésű sütikezelőt
+            alkalmaz az Ön sütibeállításainak megjegyzésére.
+          </p>
+
+          <p>
+            A választott beállításokat a böngésző
+            helyi tárolójában rögzítjük.
+          </p>
+
+          <p>
+            <strong>Tárolási kulcs:</strong>
+            redzsi_cookie_consent<br>
+
+            <strong>Szolgáltató:</strong>
+            Redzsi Rent Szeged<br>
+
+            <strong>Cél:</strong>
+            A sütibeállítások megjegyzése és alkalmazása.<br>
+
+            <strong>Érvényességi idő:</strong>
+            180 nap.
+          </p>
+
+          <p>
+            A tárolt információ tartalmazza az Ön
+            választását, a beállítások verzióját,
+            a döntés időpontját és érvényességi idejét.
+          </p>
+
+          <p>
+            A beállításokat az Ön böngészőjében tároljuk,
+            azokat külön központi adatbázisba nem továbbítjuk.
+          </p>
+
+          <p>
+            A 180 napos érvényességi idő lejárta után
+            a weboldal következő megnyitásakor ismét
+            lehetőséget biztosítunk a választásra.
+          </p>
+
+          <p>
+            Ez a tárolás a sütikezelési döntés
+            megjegyzéséhez szükséges, ezért nem igényel
+            külön hozzájárulást.
+          </p>
+
+        </div>
+      </details>
+
+
+      <!-- 4. STATISZTIKAI SÜTIK -->
+
+      <details class="season-card">
+        <summary>4. Statisztikai sütik – Google Analytics</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            Weboldalunk a Google Analytics 4 szolgáltatást
+            használja a látogatottság és a weboldal
+            használatának elemzésére.
+          </p>
+
+          <p>
+            <strong>Szolgáltató:</strong>
+            Google Ireland Limited<br>
+
+            <strong>Székhely:</strong>
+            Gordon House, Barrow Street, Dublin 4, Írország.
+          </p>
+
+          <p>
+            A szolgáltatás segítségével információt
+            kaphatunk többek között:
+          </p>
+
+          <ul>
+            <li>A weboldal látogatottságáról.</li>
+            <li>A megtekintett aloldalakról.</li>
+            <li>A látogatások időtartamáról.</li>
+            <li>A látogatók érkezési forrásáról.</li>
+            <li>A használt eszközök és böngészők típusáról.</li>
+          </ul>
+
+          <p>
+            A szolgáltatás működése során technikai
+            adatok, IP-cím, böngésző- és eszközadatok,
+            valamint sütiazonosítók kezelése történhet.
+          </p>
+
+          <h3>Jellemzően alkalmazott sütik</h3>
+
+          <p>
+            <strong>_ga</strong><br>
+            Cél: a látogatók megkülönböztetése.<br>
+            Alapértelmezett élettartam: 2 év.
+          </p>
+
+          <p>
+            <strong>_ga_WTJY2WJM1M</strong><br>
+            Cél: a látogatási munkamenet állapotának megjegyzése.<br>
+            Alapértelmezett élettartam: 2 év.
+          </p>
+
+          <p>
+            A sütik tényleges élettartamát a böngésző
+            beállításai és a szolgáltatás működése
+            is befolyásolhatják.
+          </p>
+
+          <p>
+            A Google Analytics hirdetésszemélyre szabási
+            funkcióit és a Google Signals funkciót
+            weboldalunk követőkódjában letiltjuk.
+          </p>
+
+          <p>
+            <strong>Jogalap:</strong>
+            az Ön önkéntes hozzájárulása
+            (GDPR 6. cikk (1) bekezdés a) pont).
+          </p>
+
+          <p>
+            A szolgáltatás kizárólag a statisztikai sütik
+            engedélyezése után töltődik be.
+          </p>
+
+          <p><strong>További információk:</strong></p>
+
+          <ul>
+            <li>
+              <a href="https://policies.google.com/privacy?hl=hu"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Google adatvédelmi irányelvek ↗
+              </a>
+            </li>
+
+            <li>
+              <a href="https://policies.google.com/technologies/cookies?hl=hu"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                A Google sütihasználata ↗
+              </a>
+            </li>
+          </ul>
+
+        </div>
+      </details>
+
+
+      <!-- 5. MARKETINGCÉLÚ SÜTIK -->
+
+      <details class="season-card">
+        <summary>5. Marketingcélú sütik – Meta Pixel</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            Weboldalunk a Meta Pixel szolgáltatást
+            alkalmazza a Facebookon és az Instagramon
+            megjelenő hirdetések eredményességének
+            mérésére és a marketingtevékenység támogatására.
+          </p>
+
+          <p>
+            <strong>Szolgáltató:</strong>
+            Meta Platforms Ireland Limited<br>
+
+            <strong>Székhely:</strong>
+            Merrion Road, Dublin 4, D04 X2K5, Írország.
+          </p>
+
+          <p>
+            A szolgáltatás lehetővé teheti:
+          </p>
+
+          <ul>
+            <li>A weboldal megtekintéseinek mérését.</li>
+            <li>A hirdetések eredményességének elemzését.</li>
+            <li>A weboldal látogatói alapján történő
+                hirdetési célközönségek kialakítását.</li>
+            <li>A hirdetések személyre szabását.</li>
+          </ul>
+
+          <p>
+            A szolgáltatás működése során többek között
+            IP-cím, böngésző- és eszközadatok,
+            sütiazonosítók, a megtekintett oldal címe,
+            valamint a látogatásra vonatkozó információk
+            kerülhetnek továbbításra a Meta részére.
+          </p>
+
+          <p>
+            A Meta ezeket az adatokat a saját
+            szolgáltatásaiban rendelkezésre álló
+            információkkal összekapcsolhatja.
+          </p>
+
+          <h3>Jellemzően alkalmazott sütik</h3>
+
+          <p>
+            <strong>_fbp</strong><br>
+            Cél: a böngésző azonosítása, a hirdetések
+            eredményességének mérése és a marketing
+            támogatása.<br>
+            Jellemző élettartam: 90 nap.
+          </p>
+
+          <p>
+            <strong>_fbc</strong><br>
+            Cél: a Meta-hirdetésből vagy hivatkozásból
+            történő érkezés azonosítása.<br>
+            Jellemző élettartam: 90 nap.
+          </p>
+
+          <p>
+            Nem minden süti jön létre minden látogatáskor.
+            A tényleges sütihasználat a látogatás
+            körülményeitől és a böngésző beállításaitól
+            is függ.
+          </p>
+
+          <p>
+            <strong>Jogalap:</strong>
+            az Ön önkéntes hozzájárulása
+            (GDPR 6. cikk (1) bekezdés a) pont).
+          </p>
+
+          <p>
+            A Meta Pixel kizárólag a marketingcélú
+            sütik engedélyezése után töltődik be.
+          </p>
+
+          <p><strong>További információk:</strong></p>
+
+          <ul>
+            <li>
+              <a href="https://www.facebook.com/privacy/policy/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Meta adatvédelmi szabályzata ↗
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.facebook.com/privacy/policies/cookies/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Meta sütikezelési szabályzata ↗
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.facebook.com/legal/controller_addendum"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Meta közös adatkezelési kiegészítése ↗
+              </a>
+            </li>
+          </ul>
+
+        </div>
+      </details>
+
+
+      <!-- 6. KÜLSŐ TARTALMAK -->
+
+      <details class="season-card">
+        <summary>6. Külső tartalmak – Google Térkép</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            Weboldalunk Kapcsolat aloldalán a Google
+            Térkép interaktív térképszolgáltatását
+            alkalmazzuk az átvételi hely
+            megjelenítésére.
+          </p>
+
+          <p>
+            <strong>Szolgáltató:</strong>
+            Google Ireland Limited<br>
+
+            <strong>Székhely:</strong>
+            Gordon House, Barrow Street, Dublin 4, Írország.
+          </p>
+
+          <p>
+            A térkép betöltése során az Ön böngészője
+            kapcsolatot létesít a Google szervereivel.
+            Ennek során többek között IP-cím,
+            böngésző- és eszközadatok, valamint
+            technikai információk továbbítására
+            kerülhet sor.
+          </p>
+
+          <p>
+            A Google sütiket és egyéb hasonló
+            technológiákat is alkalmazhat.
+            Ezek típusa és élettartama függhet
+            a böngésző beállításaitól, a Google-fiók
+            használatától és a Google szolgáltatásainak
+            aktuális működésétől.
+          </p>
+
+          <p>
+            <strong>Jogalap:</strong>
+            az Ön önkéntes hozzájárulása
+            (GDPR 6. cikk (1) bekezdés a) pont).
+          </p>
+
+          <p>
+            Az interaktív térkép kizárólag a külső
+            tartalmak engedélyezése után töltődik be.
+          </p>
+
+          <p>
+            Elutasítás esetén az átvételi hely címe
+            és az Útvonaltervezés hivatkozás továbbra
+            is elérhető marad.
+          </p>
+
+          <p>
+            Az Útvonaltervezés hivatkozás megnyitásakor
+            Ön a Google saját weboldalára lép át,
+            ahol a Google adatkezelési és sütikezelési
+            szabályai érvényesek.
+          </p>
+
+          <p><strong>További információk:</strong></p>
+
+          <ul>
+            <li>
+              <a href="https://policies.google.com/privacy?hl=hu"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Google adatvédelmi irányelvek ↗
+              </a>
+            </li>
+
+            <li>
+              <a href="https://policies.google.com/technologies/cookies?hl=hu"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                A Google sütihasználata ↗
+              </a>
+            </li>
+          </ul>
+
+        </div>
+      </details>
+
+
+      <!-- 7. HOZZÁJÁRULÁS -->
+
+      <details class="season-card">
+        <summary>7. A hozzájárulás megadása és módosítása</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            A weboldal első megnyitásakor a sütikezelő
+            segítségével Ön dönthet az opcionális
+            sütik és külső tartalmak használatáról.
+          </p>
+
+          <p>
+            Az alábbi lehetőségek közül választhat:
+          </p>
+
+          <ul>
+            <li>
+              <strong>Összes elfogadása:</strong>
+              valamennyi opcionális kategória engedélyezése.
+            </li>
+
+            <li>
+              <strong>Összes elutasítása:</strong>
+              valamennyi opcionális kategória elutasítása.
+            </li>
+
+            <li>
+              <strong>Egyéni beállítások:</strong>
+              az egyes kategóriák külön-külön történő
+              engedélyezése vagy elutasítása.
+            </li>
+          </ul>
+
+          <p>
+            Az opcionális kategóriák alapértelmezés
+            szerint nincsenek engedélyezve.
+          </p>
+
+          <p>
+            A hozzájárulás megadása önkéntes.
+            Az opcionális sütik elutasítása nem
+            akadályozza a weboldal alapvető használatát,
+            a kapcsolatfelvételt vagy a bérlést.
+          </p>
+
+          <p>
+            Ön a hozzájárulását bármikor módosíthatja
+            vagy visszavonhatja a weboldal láblécében
+            található Sütibeállítások gomb segítségével.
+          </p>
+
+          <p>
+            A hozzájárulás visszavonása nem érinti
+            a visszavonást megelőző adatkezelés
+            jogszerűségét.
+          </p>
+
+          <p>
+            A beállítások módosításakor a sütikezelő
+            letiltja a visszavont kategóriához tartozó
+            szolgáltatások további betöltését, és
+            megkísérli eltávolítani az érintett,
+            saját domainünkön tárolt követősütiket.
+          </p>
+
+          <p>
+            Más szolgáltatók domainjén tárolt sütik
+            közvetlen törlésére weboldalunknak nincs
+            lehetősége. Ezeket Ön a böngészőjében
+            kezelheti vagy törölheti.
+          </p>
+
+          <p>
+            A beállítások az adott böngészőre
+            vonatkoznak. Másik eszköz vagy böngésző
+            használatakor ismét szükség lehet
+            a választás megadására.
+          </p>
+
+          <p>
+            <button type="button"
+                    class="privacy-toggle redzsi-cookie-reopen">
+              Sütibeállítások módosítása
+            </button>
+          </p>
+
+        </div>
+      </details>
+
+
+      <!-- 8. ADATOKHOZ VALÓ HOZZÁFÉRÉS -->
+
+      <details class="season-card">
+        <summary>8. Az adatok címzettjei és nemzetközi adattovábbítás</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            A statisztikai és marketingcélú
+            szolgáltatásokból származó jelentésekhez
+            az Adatkezelő és az általa feljogosított
+            személyek férhetnek hozzá.
+          </p>
+
+          <p>
+            Az Ön által engedélyezett szolgáltatásoktól
+            függően az adatok címzettjei lehetnek:
+          </p>
+
+          <ul>
+            <li>Google Ireland Limited.</li>
+            <li>Meta Platforms Ireland Limited.</li>
+          </ul>
+
+          <p>
+            A Google és a Meta az adott szolgáltatástól
+            és adatkezelési művelettől függően
+            adatfeldolgozóként, önálló adatkezelőként
+            vagy közös adatkezelőként járhat el.
+          </p>
+
+          <p>
+            A Meta Pixel alkalmazása során a Meta
+            részére történő adatgyűjtés és adattovábbítás
+            tekintetében közös adatkezelés valósulhat meg
+            a Meta vonatkozó szerződési feltételei szerint.
+          </p>
+
+          <p>
+            A szolgáltatások működése során az Európai
+            Gazdasági Térségen kívüli adattovábbításra
+            is sor kerülhet.
+          </p>
+
+          <p>
+            Az alkalmazandó garanciák közé tartozhatnak
+            az Európai Bizottság megfelelőségi határozatai,
+            ideértve az EU–USA adatvédelmi keretrendszert
+            az arra jogosult szervezetek esetében,
+            valamint az általános szerződési feltételek.
+          </p>
+
+          <p>
+            Az adattovábbítás részleteiről és az
+            alkalmazott garanciákról a szolgáltatók
+            adatvédelmi tájékoztatóiban található
+            további információ.
+          </p>
+
+        </div>
+      </details>
+
+
+      <!-- 9. ADATMEGŐRZÉS -->
+
+      <details class="season-card">
+        <summary>9. Az adatok megőrzése és a sütik törlése</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            A sütibeállítások érvényességi ideje
+            180 nap. A szolgáltatások által alkalmazott
+            sütik ettől eltérő élettartammal rendelkezhetnek.
+          </p>
+
+          <p>
+            A sütik élettartama nem feltétlenül egyezik
+            meg a szolgáltatók szerverein tárolt
+            adatok megőrzési idejével.
+          </p>
+
+          <p>
+            A szolgáltatók saját adatkezelésére
+            és adatmegőrzésére a vonatkozó adatvédelmi
+            szabályzataik és szolgáltatási feltételeik
+            irányadók.
+          </p>
+
+          <p>
+            Ön a böngésző beállításaiban bármikor
+            törölheti vagy letilthatja a sütiket,
+            valamint törölheti a weboldalhoz tartozó
+            helyi tárolási adatokat.
+          </p>
+
+          <p>
+            A sütibeállítások törlését követően
+            weboldalunk ismét felkínálja a választás
+            lehetőségét.
+          </p>
+
+        </div>
+      </details>
+
+
+      <!-- 10. ÉRINTETTI JOGOK -->
+
+      <details class="season-card">
+        <summary>10. Az Ön jogai és jogorvoslati lehetőségei</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            Ön a GDPR-ban meghatározott feltételek
+            szerint jogosult:
+          </p>
+
+          <ul>
+            <li>Tájékoztatást és hozzáférést kérni az adataihoz.</li>
+            <li>Kérni adatainak helyesbítését vagy törlését.</li>
+            <li>Kérni az adatkezelés korlátozását.</li>
+            <li>Élni az adathordozhatósághoz való jogával.</li>
+            <li>Tiltakozni a jogos érdeken alapuló adatkezelés ellen.</li>
+            <li>Bármikor visszavonni a hozzájárulását.</li>
+          </ul>
+
+          <p>
+            Az Adatkezelő a weboldal sütikezelése
+            során nem alkalmaz kizárólag automatizált,
+            Önre nézve joghatással vagy hasonlóan
+            jelentős következménnyel járó döntéshozatalt.
+          </p>
+
+          <p>
+            Adatkezeléssel kapcsolatos kérdésével
+            vagy kérelmével az alábbi e-mail-címen
+            fordulhat hozzánk:
+          </p>
+
+          <p>
+            <a href="mailto:redzsirentszeged@gmail.com">
+              redzsirentszeged@gmail.com
+            </a>
+          </p>
+
+          <p>
+            Kérelmét főszabály szerint egy hónapon
+            belül megválaszoljuk.
+          </p>
+
+          <p>
+            Ön jogosult bírósághoz fordulni,
+            illetve panaszt benyújtani a Nemzeti
+            Adatvédelmi és Információszabadság
+            Hatósághoz (NAIH).
+          </p>
+
+          <p>
+            <a href="https://www.naih.hu"
+               target="_blank"
+               rel="noopener noreferrer">
+              www.naih.hu ↗
+            </a>
+          </p>
+
+        </div>
+      </details>
+
+
+      <!-- 11. TOVÁBBI TÁJÉKOZTATÓK -->
+
+      <details class="season-card">
+        <summary>11. További adatkezelési tájékoztatók</summary>
+
+        <div class="privacy-content">
+
+          <p>
+            Jelen tájékoztató a weboldalon alkalmazott
+            sütikre, hasonló technológiákra és
+            beágyazott külső szolgáltatásokra vonatkozik.
+          </p>
+
+          <p>
+            A bérléssel, kapcsolatfelvétellel és
+            közösségi médián keresztül történő
+            érdeklődéssel kapcsolatos adatkezelésről
+            további tájékoztatóinkban olvashat.
+          </p>
+
+          <ul>
+            <li>
+              <a href="documents/adatkezelesi_tajekoztato.pdf"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Általános adatkezelési tájékoztató ↗
+              </a>
+            </li>
+
+            <li>
+              <a href="adatkezeles-meta.html"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Közösségi médiával kapcsolatos
+                adatkezelési tájékoztató ↗
+              </a>
+            </li>
+          </ul>
+
+          <p>
+            A tájékoztatót a weboldal működésének,
+            az alkalmazott szolgáltatásoknak vagy
+            a vonatkozó jogszabályoknak a változása
+            esetén aktualizáljuk.
+          </p>
+
+        </div>
+      </details>
+
+
+      <div class="privacy-bottom">
+
+        <p class="muted">
+          Utolsó frissítés: 2026. december 6.
+        </p>
+
+        <a href="index.html">
+          Redzsi Rent Szeged – weboldal ↗
+        </a>
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="text-align: center;">
+      <span>Redzsi 2026</span>
+    </div>
+  </footer>
+
+  <script>
+    const privacyToggle =
+      document.getElementById("privacy-toggle");
+
+    const privacySections =
+      document.querySelectorAll(".privacy-page details");
+
+    function updatePrivacyToggle() {
+      const allOpen = Array.from(privacySections)
+        .every(section => section.open);
+
+      privacyToggle.textContent = allOpen
+        ? "Összes bezárása"
+        : "Összes megnyitása";
+    }
+
+    privacyToggle.hidden = false;
+
+    privacyToggle.addEventListener("click", () => {
+      const allOpen = Array.from(privacySections)
+        .every(section => section.open);
+
+      privacySections.forEach(section => {
+        section.open = !allOpen;
+      });
+
+      updatePrivacyToggle();
+    });
+
+    privacySections.forEach(section => {
+      section.addEventListener(
+        "toggle",
+        updatePrivacyToggle
+      );
+    });
+  </script>
+
+</body>
+</html>
